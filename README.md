@@ -51,12 +51,23 @@ google-auth-oauthlib
    python main.py
    ```
 
-## Nasil Kullanilir?
+## Ekran Görüntüleri ve Kullanım
 
-- **Indir Sekmesi:** Instagram video URL'sini girerek videoyu indirebilirsiniz. Ayni sekmeden "SS Cek" diyerek ilgili gonderideki yorumlarin otomatik ekran goruntulerini ve metinlerini yakalayabilirsiniz.
-- **Montaj Sekmesi:** Indirilen video uzerinde zaman cizelgesi olusturabilir, hangi saniyelerde hangi yorumlarin cikacagini ve okunacagini belirleyebilirsiniz. TTS metinlerini manuel olarak duzenleyebilirsiniz.
-- **Yukle Sekmesi:** Uretilen final_video.mp4 dosyasina baslik, aciklama, gizlilik ayarlari girerek YouTube'a yukleyebilirsiniz.
-- **Ayarlar Sekmesi:** Instagram hesabiniz icin (anonim sinirina takilmamak adina) tarayici uzerinden cookie olusturabilir, YouTube baglantilarinizi yonetebilir ve kanal profil ayarlarini yapabilirsiniz.
+### İndir Sekmesi
+![İndir Sekmesi](ss/indir.png)
+Instagram video URL'sini girerek videoyu indirebilirsiniz. Ayni sekmeden "SS Cek" diyerek ilgili gonderideki yorumlarin otomatik ekran goruntulerini ve metinlerini yakalayabilirsiniz.
+
+### Montaj Sekmesi
+![Montaj Sekmesi](ss/montaj.png)
+Indirilen video uzerinde zaman cizelgesi olusturabilir, hangi saniyelerde hangi yorumlarin cikacagini ve okunacagini belirleyebilirsiniz. TTS metinlerini manuel olarak duzenleyebilirsiniz.
+
+### Yukle Sekmesi
+![Yukle Sekmesi](ss/yukle.png)
+Uretilen final_video.mp4 dosyasina baslik, aciklama, gizlilik ayarlari girerek YouTube'a yukleyebilirsiniz.
+
+### Ayarlar Sekmesi
+![Ayarlar Sekmesi](ss/ayarlar.png)
+Instagram hesabiniz icin (anonim sinirina takilmamak adina) tarayici uzerinden cookie olusturabilir, YouTube baglantilarinizi yonetebilir ve kanal profil ayarlarini yapabilirsiniz.
 
 ## Guvenlik Notu
 
