@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Instagram Sessions (ÇOK KRİTİK)
+*.pkl
+insta_session.pkl
+accounts/
+
+# YouTube & Google API Secrets (ÇOK KRİTİK)
+*client_secrets.json
+en_client_secrets.json
+tr_client_secrets.json
+youtube_token.pkl
+*.pickle
+
+# Kullanıcıya Özel Ayarlar / Veriler
+kanal_ayarlari.json
+*_channel_foto.jpg
+
+# OS generated files
+.DS_Store
+Thumbs.db
